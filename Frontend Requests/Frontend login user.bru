@@ -1,0 +1,22 @@
+meta {
+  name: Frontend login user
+  type: http
+  seq: 7
+}
+
+post {
+  url: http://localhost:5173/api/login
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "username": "doe",
+    "password": "pass123"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

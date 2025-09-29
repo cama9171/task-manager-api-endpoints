@@ -1,0 +1,19 @@
+meta {
+  name: Get all users
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{BACKEND_URL}}/api/users
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkb2UiLCJpYXQiOjE3NTg3Mjg0NjgsImV4cCI6MTc1ODc0NjQ2OH0.gBuZImkFbmSS8ccf0KnDQEtF8e2zArFfREloQpgkWH4
+}
+
+settings {
+  encodeUrl: true
+}

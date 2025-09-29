@@ -1,0 +1,26 @@
+meta {
+  name: Login user and get Auth token
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{BACKEND_URL}}/api/login
+  body: json
+  auth: none
+}
+
+headers {
+  ~X-CSRF-TOKEN: sYEM68sXY0SWObaTF-_J3SlXhR05Ck0stfwWimjnAi7GSMoR0rZt2q11VH27XNSldsL96hthqCUOaHkB0Mhy6FHWZh7yLvx0
+}
+
+body:json {
+  {
+    "username": "doe",
+    "password": "pass123"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,19 @@
+meta {
+  name: Get all tasks
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{BACKEND_URL}}/api/tasks
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkb2UiLCJpYXQiOjE3NTg3NjA2MTMsImV4cCI6MTc1ODc3ODYxM30.Eglhif4II5wRXnOh56oGxTnaOnVawTJD1Rko3s7-VTo
+}
+
+settings {
+  encodeUrl: true
+}

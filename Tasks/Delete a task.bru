@@ -1,0 +1,15 @@
+meta {
+  name: Delete a task
+  type: http
+  seq: 4
+}
+
+delete {
+  url: {{BACKEND_URL}}/api/tasks/5
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

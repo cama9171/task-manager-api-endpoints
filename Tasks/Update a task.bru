@@ -1,0 +1,27 @@
+meta {
+  name: Update a task
+  type: http
+  seq: 3
+}
+
+put {
+  url: {{BACKEND_URL}}/api/tasks/1
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkb2UiLCJpYXQiOjE3NTg3NjA2MTMsImV4cCI6MTc1ODc3ODYxM30.Eglhif4II5wRXnOh56oGxTnaOnVawTJD1Rko3s7-VTo
+}
+
+body:json {
+  {
+    "title": "Do homework 22",
+    "status": true,
+    "userId": 4
+  }
+}
+
+settings {
+  encodeUrl: true
+}

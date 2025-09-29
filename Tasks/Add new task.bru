@@ -1,0 +1,27 @@
+meta {
+  name: Add new task
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{BACKEND_URL}}/api/tasks
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkb2UiLCJpYXQiOjE3NTg3Mjg5ODksImV4cCI6MTc1ODc0Njk4OX0.p5ParUWAhfGRJHqezbUBOQ8R_17jf6mh_sgbWMeQDxo
+}
+
+body:json {
+  {
+    "title": "Do exercise CHAM",
+    "status": false,
+    "userId": 3
+  }
+}
+
+settings {
+  encodeUrl: true
+}

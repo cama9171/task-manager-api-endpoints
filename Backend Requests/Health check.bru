@@ -1,0 +1,20 @@
+meta {
+  name: Health check
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{BACKEND_URL}}/api/
+  body: none
+  auth: basic
+}
+
+auth:basic {
+  username: ca
+  password: ca
+}
+
+settings {
+  encodeUrl: true
+}

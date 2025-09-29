@@ -1,0 +1,15 @@
+meta {
+  name: Get user by ID
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{BACKEND_URL}}/api/users/4
+  body: none
+  auth: basic
+}
+
+settings {
+  encodeUrl: true
+}

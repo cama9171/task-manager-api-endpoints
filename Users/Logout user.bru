@@ -1,0 +1,19 @@
+meta {
+  name: Logout user
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{BACKEND_URL}}/api/logout
+  body: json
+  auth: none
+}
+
+headers {
+  Cookie: TASKVOLT_TOKEN=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkb2UiLCJpYXQiOjE3NTgyNzAzMzcsImV4cCI6MTc1ODI4ODMzN30.D0Swb55u2fNpD3vl_GfxBPS-IVl-_HGXd7AFBtBoXRQ; Max-Age=3600; Path=/; Expires=Fri, 19 Sep 2025 09:25:37 GMT; HttpOnly; SameSite=Lax
+}
+
+settings {
+  encodeUrl: true
+}

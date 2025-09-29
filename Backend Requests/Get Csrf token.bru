@@ -1,0 +1,20 @@
+meta {
+  name: Get Csrf token
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:8080/api/csrf-token
+  body: none
+  auth: basic
+}
+
+auth:basic {
+  username: ca
+  password: ca
+}
+
+settings {
+  encodeUrl: true
+}
